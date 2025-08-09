@@ -1,8 +1,11 @@
 #root {
   margin: 16px;
+  min-height: 150vh;
+  background: #222222;   
+  padding: 16px; 
 }
 
-ul {
+/* ul {
   display: flex;
   flex-wrap: wrap;
 }
@@ -13,4 +16,78 @@ li {
   padding: 8px;
   border: whitesmoke 3px solid;
   border-radius: 8px;
+} */
+
+body {
+  background-color: #222222;
+  color: #eeeeee;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.stat {
+  margin: 4px 0;
+}
+
+.grid {
+  display: flex;              
+  flex-wrap: nowrap;          
+  overflow-x: auto;          
+  gap: 15px;                 
+  padding: 0;
+  list-style: none;
+  margin-top: 15px;
+  
+}
+
+.card {
+  flex: 0 0 200px;
+  background-color: #222222;
+  border: 2px solid #dbdbdb;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.imageBox {
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imageBox img {
+  width: 230px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.card > div {
+  padding: 10px;
+}
+
+.card h3 {
+  margin: 0 0 6px 0;
+}
+
+.card p {
+  margin: 4px 0;
+  color: #ccc;
+  font-size: 0.95rem;
+}
+
+.addBtn {
+  margin-top: 8px;
+  width: 100%;
+  padding: 8px 0;
+  border-radius: 6px;
+  background-color: #0a0a0a;
+  color: #eeeeee;
 }
